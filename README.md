@@ -5,8 +5,9 @@
 
 ![WIREGATE の画面(左: タイトル、右: 遊んでいる所)](WIREGATE_screen.png)
 
-- 版: V1.0
+- 版: V1.1
 - (C)WIREGATE 2026 NEZIPOP
+- English: [README_en.md](README_en.md)
 
 ## ファイル
 
@@ -16,6 +17,7 @@
 | `WIREGATE.mzt` | テープのイメージ |
 | `WIREGATE_README.txt` | 遊び方の説明(この README と同じ内容のテキスト版) |
 | `WIREGATE_screen.png` | 画面の写真 |
+| `README_en.md` | 英語の説明 |
 
 ## 必要な機器
 

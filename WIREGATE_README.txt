@@ -1,4 +1,4 @@
-WIREGATE  V1.0
+WIREGATE  V1.1
 (C)WIREGATE 2026 NEZIPOP
 https://github.com/nezipop/WIREGATE
 
@@ -75,16 +75,13 @@ https://github.com/nezipop/WIREGATE
   (1・2 はキーボード上段の数字キーです)
 
 
-■ 制作
-  企画・ディレクション・デザイン・テスト・調整   NEZIPOP
-  プログラム・作曲(効果音を含む)              Claude(Anthropic)
-
-  自機・敵・ボスの形は、NEZIPOP の「XELA BLADE」のモデルから。
-  3 声の曲のプレイヤーは、NEZIPOP の「LIMIT OVER」から。
-  曲と効果音は、このゲームのためのオリジナルです。
+■ クレジット
+  * 制作: NEZIPOP(2026)
+  * 企画・ディレクション・デザイン・テスト・調整: NEZIPOP
+  * プログラム・作曲(効果音を含む): Claude(Anthropic)
+  * 自機・敵・ボスの形は NEZIPOP の「XELA BLADE」のモデルから、
+    3 声の曲のプレイヤーは NEZIPOP の「LIMIT OVER」から使っています。
 
 
 ■ 配布
   https://github.com/nezipop/WIREGATE
-
-  【作者が書き足す所】配布や転載の条件(GitHub のライセンスに合わせて)。
